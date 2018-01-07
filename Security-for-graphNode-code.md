@@ -18,4 +18,4 @@ In order to be useful, code within the graphNode's also needs to have access to:
 * a graphNode can potentially be an empty dictionary, so there is no limitation on the creation of them in memory, however, new nodes cannot be created with the same ID as existing nodes. Because the graphNodes do not have direct access to the persistence mechanism, there is no manner for code to alter existing node definitions from beneath the application layer.
 
 #### Application Configuration
-`codeBlock` code in graphNodes has access to atApplication.configuration read only through the use of the getConfiguration function
+* `codeBlock` code in graphNodes has access to atApplication.configuration read only through the use of the getConfiguration function
