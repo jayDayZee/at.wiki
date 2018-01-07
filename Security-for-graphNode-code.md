@@ -11,7 +11,7 @@ In order to be useful, code within the graphNode's also needs to have access to:
 
 #### Persistence Mechanism
 * graphNodes have indirect access to the persistence mechanism
-  * during the preamble, before the `codeBlock` is `eval`uated, data is read from the database if a request is placed in `traveller.atStore`
+  * during the preamble, before the `codeBlock` is `eval`uated, data is read from or written to the database if a request is placed in `traveller.atStore`
   * the results are filed in traveller.atStore.results
 
 #### Creating new Nodes
